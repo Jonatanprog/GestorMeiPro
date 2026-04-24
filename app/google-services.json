@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "425282417317",
+    "project_id": "gestormeipro",
+    "storage_bucket": "gestormeipro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:425282417317:android:8f156d6f6c9da305c5d34c",
+        "android_client_info": {
+          "package_name": "com.gestormei.pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLIXXjogZYfZ1qbqTeBOkLWJBdCEQxabA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
